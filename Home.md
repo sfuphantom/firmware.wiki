@@ -4,7 +4,8 @@ Team Phantom writes embedded C firmware on a TI Hercules microcontroller. We use
 
 https://www.digikey.ca/product-detail/en/texas-instruments/LAUNCHXL2-TMS57012/296-41109-ND/5213135
 
-Send a message to Joe on slack to see if he has any extra launchpads
+Send a message to Joe and Will on slack to see if he has any extra launchpads.
+EDIT: We just ordered 5 new ones :)
 
 ## TI TMS570 Information
 
