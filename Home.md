@@ -16,8 +16,8 @@ Getting started:
 
 Launchpad info:
 - [Jumper settings](http://processors.wiki.ti.com/index.php/LAUNCHXL2_TMS57012:_JumperSettings) - different jumpers will provide connections between different parts of the board
-- [Schematics](http://processors.wiki.ti.com/images/f/f6/LAUNCHXL2_TMS57012_RM46_REVA_Eagle.zip) - useful when you need to see which pins map to what outputs
-- [Board design and parts](http://processors.wiki.ti.com/images/7/7d/LAUNCHXL2_TMS57012_RM46_REVA_Mfg.zip) - if you are curious about the pcb design of the launchpad
+- [Schematics](http://processors.wiki.ti.com/images/c/c1/LAUNCHXL2_TMS57012_RM46_REVA.pdf) - useful when you need to see which pins map to what outputs
+- [Board design and parts](http://processors.wiki.ti.com/images/f/f6/LAUNCHXL2_TMS57012_RM46_REVA_Eagle.zip) - if you are curious about the pcb design of the launchpad
 
 Microcontroller info:
 - [Datasheet](http://www.ti.com/lit/pdf/spns190) - huge document, use as a reference when needed, has every single thing about the microcontroller
