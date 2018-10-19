@@ -22,6 +22,9 @@ Launchpad info:
 Microcontroller info:
 - [Datasheet](http://www.ti.com/lit/pdf/spns190) - huge document, use as a reference when needed, has every single thing about the microcontroller
 
+Driver info:
+- [Driver](https://www.ftdichip.com/Drivers/D2XX.htm) - Required to work on  VCU 
+
 ## Next Steps in Learning
 
 Once you have set up your launchpad and mastered Project 0, you're ready for the next steps! Below you will find a series of videos on different peripherals of our microcontroller. You'll learn how to communicate using different serial protocols, how to read sensors using analog to digital converters, output pulse-width modulated waves and a lot more..
