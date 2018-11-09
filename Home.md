@@ -12,6 +12,8 @@ Team Phantom writes embedded C firmware on a TI Hercules microcontroller. We use
 The following info can be found here: [TI TMS570LS12 WIKI](http://processors.wiki.ti.com/index.php/LAUNCHXL2-TMS57012)
 
 Getting started:
+- - Download Code Composer Studio 7 [here](http://processors.wiki.ti.com/index.php/Download_CCS)
+  - Also, in general, when using Halcogen, use 2k resolution at 100% display in case buttons/check box are not in place
 - [Project 0!](http://processors.wiki.ti.com/index.php/LAUNCHXL2_TMS57012:_Project_0) This is how you first start up once you have your launchpad 
 
 Launchpad info:
