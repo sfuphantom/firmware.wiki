@@ -22,7 +22,8 @@ Launchpad info:
 - [Board design and parts](http://processors.wiki.ti.com/images/f/f6/LAUNCHXL2_TMS57012_RM46_REVA_Eagle.zip) - if you are curious about the pcb design of the launchpad
 
 Microcontroller info:
-- [Datasheet](http://www.ti.com/lit/pdf/spns190) - huge document, use as a reference when needed, has every single thing about the microcontroller
+- [Datasheet](http://www.ti.com/lit/pdf/spns190) - explains overview of the MCU, footprint, pin count, pin mux/IO
+- [Technical Reference Manual](http://www.ti.com/lit/ug/spnu515c/spnu515c.pdf) - huge document, use as a reference when needed, has every single thing about the microcontroller
 
 Driver info:
 - [Driver](https://www.ftdichip.com/Drivers/D2XX.htm) - Required to work on  VCU 
