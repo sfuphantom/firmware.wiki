@@ -7,7 +7,7 @@ Team Phantom writes embedded C firmware on a TI Hercules microcontroller. We use
 > Send a message to Joe and Will on slack to see if he has any extra launchpads<br/>
 > EDIT: We just ordered 5 new ones :)
 
-## TI TMS57012 Information
+## TI TMS570122x Information
 
 The following info can be found here: [TI TMS570LS12 WIKI](http://processors.wiki.ti.com/index.php/LAUNCHXL2-TMS57012)
 
