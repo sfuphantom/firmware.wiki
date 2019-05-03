@@ -28,6 +28,8 @@ Microcontroller info:
 Driver info:
 - [Driver](https://www.ftdichip.com/Drivers/D2XX.htm) - Required to work on  VCU 
 
+freeRTOS:
+- [freeRTOS Halcogen port to TMS570LS1227PGE](http://www.ti.com/lit/an/spna237/spna237.pdf) - Needed since Halcogen doesn't provide a specific configuration for our MCU variant. 
 ## Next Steps in Learning
 
 Once you have set up your launchpad and mastered Project 0, you're ready for the next steps! Below you will find a series of videos on different peripherals of our microcontroller. You'll learn how to communicate using different serial protocols, how to read sensors using analog to digital converters, output pulse-width modulated waves and a lot more..
