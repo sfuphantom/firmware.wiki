@@ -39,15 +39,14 @@ https://www.youtube.com/watch?v=RB5lAcAtwx0&index=16&list=PLISmVLHAZbTTsPaPRmme9
 
 - [Using the SCI for UART Communication](https://www.youtube.com/watch?v=PpalANwuzIo&list=PLISmVLHAZbTTsPaPRmme9Rbqy5GNWHyR6&index=19)
 
-- [Using the 12-bit ADC for analog inputs (hint: you may need to look in the schematics to find out what pin our ambient light sensor is)](https://www.youtube.com/watch?v=YOBWhFE0LZg&t=1s)
+- [Using the 12-bit ADC for analog inputs](https://www.youtube.com/watch?v=YOBWhFE0LZg&t=1s) - (hint: you may need to look in the schematics to find out what pin our ambient light sensor is)
 
 - [Using the NHET to generate PWM (pulse-width modulation)](https://www.youtube.com/watch?v=O1BlOvi8Sn0&index=18&list=PLISmVLHAZbTTsPaPRmme9Rbqy5GNWHyR6)
 
-- [MibSPI Overview - Multi-input buffered SPI, basically a faster version of SPI
-(for bonus points: figure out how many different SPI and MibSPI buses are on our microcontroller - TMS570LS1224)](https://www.youtube.com/watch?v=kfQSalFZuPQ&list=PLISmVLHAZbTTsPaPRmme9Rbqy5GNWHyR6&index=13)
+- [MibSPI Overview](https://www.youtube.com/watch?v=kfQSalFZuPQ&list=PLISmVLHAZbTTsPaPRmme9Rbqy5GNWHyR6&index=13) - Multi-input buffered SPI, basically a faster version of SPI (for bonus points: figure out how many different SPI and MibSPI buses are on our microcontroller - TMS570LS1224/1227)
 
-- [CAN Communication - This is vital to be able to communicate in the automotive industry
-(can be a bit tricky, might be helpful to take a look at the examples folder as well)](https://www.youtube.com/watch?v=TrKQN-sor-s&list=PLISmVLHAZbTTsPaPRmme9Rbqy5GNWHyR6&index=14)
+- [CAN Communication](https://www.youtube.com/watch?v=TrKQN-sor-s&list=PLISmVLHAZbTTsPaPRmme9Rbqy5GNWHyR6&index=14) - This is vital to be able to communicate in the automotive industry
+(can be a bit tricky, might be helpful to take a look at the examples folder as well)
 
 
 
