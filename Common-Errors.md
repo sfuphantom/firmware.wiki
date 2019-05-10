@@ -10,7 +10,8 @@ Solution: Try to see that all your include files are correct also ensure that yo
 
 ![Debugger Connection](https://user-images.githubusercontent.com/18123877/57494414-f6e21180-727d-11e9-99ec-8f965516085a.png)
 
-2) If you're getting an error "Cannot open source file F021.h" - shown below. 
+2)If you're getting an error "Cannot open source file F021.h" - shown below. 
+
 ![F021Error](https://user-images.githubusercontent.com/33042545/57495211-f8add400-7281-11e9-9467-d60882ab6c35.PNG)
 
 Solution: Check to ensure you have the include files as shown below. 
@@ -20,7 +21,8 @@ Solution: Check to ensure you have the include files as shown below.
 ![3](https://user-images.githubusercontent.com/33042545/57495216-fea3b500-7281-11e9-9a7e-75983353af0f.png)
 ![4](https://user-images.githubusercontent.com/33042545/57495219-006d7880-7282-11e9-9754-36e810904346.png)
 
-3) The following ''LoopBackType_t" error occurred when implementing the mibSPI: 
+3)The following ''LoopBackType_t" error occurred when implementing the mibSPI:
+ 
 ![1](https://user-images.githubusercontent.com/33042545/57496225-aa4f0400-7286-11e9-9194-2f452d4f2ad5.png)
 
 Solution: Replace "Digital" with "Digital_Lbk". 
