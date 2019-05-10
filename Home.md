@@ -12,7 +12,7 @@ Team Phantom writes embedded C firmware on a TI Hercules microcontroller. We use
 The following info can be found here: [TI TMS570LS12 WIKI](http://processors.wiki.ti.com/index.php/LAUNCHXL2-TMS57012)
 
 Getting started:
-- - Download Code Composer Studio 7 [here](http://processors.wiki.ti.com/index.php/Download_CCS)
+- - Download Code Composer Studio [here](http://processors.wiki.ti.com/index.php/Download_CCS)
   - Also, in general, when using Halcogen, use 2k resolution at 100% display in case buttons/check box are not in place
 - [Project 0!](http://processors.wiki.ti.com/index.php/LAUNCHXL2_TMS57012:_Project_0) This is how you first start up once you have your launchpad 
 
@@ -48,5 +48,11 @@ https://www.youtube.com/watch?v=RB5lAcAtwx0&index=16&list=PLISmVLHAZbTTsPaPRmme9
 - [CAN Communication](https://www.youtube.com/watch?v=TrKQN-sor-s&list=PLISmVLHAZbTTsPaPRmme9Rbqy5GNWHyR6&index=14) - This is vital to be able to communicate in the automotive industry
 (can be a bit tricky, might be helpful to take a look at the examples folder as well)
 
+## freeRTOS Learning
+After becoming comfortable with some of the peripherals on the TMS570, you're ready to enter the world of real time operating systems! Follow the links below to learn more about how freeRTOS works and the details behind its operation. It's highly encouraged to create your own mini projects that build upon these fundamentals. 
 
+- [What is freeRTOS?](http://socialledge.com/sjsu/index.php/FreeRTOS_Tutorial) - Intro to the functions and basics of freeRTOS. Read through the document and watch the Youtube videos linked inside.
 
+- [freeRTOS Project 0](http://hwtourist.blogspot.com/2013/08/hercules-launchpad-freertos-project-0.html) - Setting up freeRTOS in Halcogen. Creates two tasks and sends data between them with a queue. 
+
+NOTE: If using a Launchpad or VCU REV0, make sure to select TMS570LS1224PGE_FREERTOS in Halcogen. If using a VCU REV1 or above, the MCU is a TMS570LS1227PGE which does NOT have a freeRTOS version in Halcogen. [This](http://www.ti.com/lit/an/spna237/spna237.pdf) document needs to be followed to create the right Halcogen setup.
