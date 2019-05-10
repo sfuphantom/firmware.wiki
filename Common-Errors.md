@@ -3,7 +3,7 @@ Here are some of the common errors we've run into, and the solutions we've found
 
 If you are getting the error of unable to open source file "stdint.h"
 
-https://slack-files.com/T28U9LB44-FJC4A4606-04a9d18ae3
+![Error](https://slack-files.com/T28U9LB44-FJC4A4606-04a9d18ae3)
 
 Try to see that all your include files are correct also ensure that you are using the proper connection type, as shown below 
 
