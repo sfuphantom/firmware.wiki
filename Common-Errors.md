@@ -3,10 +3,10 @@ Here are some of the common errors we've run into, and the solutions we've found
 
 If you are getting the error of unable to open source file "stdint.h"
 
-![Error](https://slack-files.com/T28U9LB44-FJC4A4606-04a9d18ae3)
+![Error](https://user-images.githubusercontent.com/18123877/57494378-c4d0af80-727d-11e9-9508-9901881bb2f3.png)
 
 Try to see that all your include files are correct also ensure that you are using the proper connection type, as shown below 
 
-https://slack-files.com/T28U9LB44-FJ9TW6TTP-645b1281f9
+![Includes](https://user-images.githubusercontent.com/18123877/57494397-e7fb5f00-727d-11e9-9523-f9fed4dfba4a.png)
 
-https://files.slack.com/files-pri/T28U9LB44-FJBQCA5U7/image.png
+![Debugger Connection](https://user-images.githubusercontent.com/18123877/57494414-f6e21180-727d-11e9-99ec-8f965516085a.png)
