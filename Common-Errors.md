@@ -1,7 +1,7 @@
 Here are some of the common errors we've run into, and the solutions we've found that fix them.
 
 
-If you are getting the error of unable to open source file "stdint.h"
+1) If you are getting the error of unable to open source file "stdint.h"
 
 ![Error](https://user-images.githubusercontent.com/18123877/57494378-c4d0af80-727d-11e9-9508-9901881bb2f3.png)
 
@@ -10,3 +10,14 @@ Try to see that all your include files are correct also ensure that you are usin
 ![Includes](https://user-images.githubusercontent.com/18123877/57494397-e7fb5f00-727d-11e9-9523-f9fed4dfba4a.png)
 
 ![Debugger Connection](https://user-images.githubusercontent.com/18123877/57494414-f6e21180-727d-11e9-99ec-8f965516085a.png)
+
+2) If you're getting an error "Cannot open source file F021.h" - shown below. 
+![F021Error](https://user-images.githubusercontent.com/33042545/57495211-f8add400-7281-11e9-9467-d60882ab6c35.PNG)
+
+Solution: Check to ensure you have the include files as shown below. 
+
+![1](https://user-images.githubusercontent.com/33042545/57495213-fba8c480-7281-11e9-80e9-7e26b6b146e0.png)
+![2](https://user-images.githubusercontent.com/33042545/57495215-fd728800-7281-11e9-8f10-23d66f3c2af2.png)
+![3](https://user-images.githubusercontent.com/33042545/57495216-fea3b500-7281-11e9-9a7e-75983353af0f.png)
+![4](https://user-images.githubusercontent.com/33042545/57495219-006d7880-7282-11e9-9754-36e810904346.png)
+
