@@ -4,8 +4,7 @@ Team Phantom writes embedded C firmware on a TI Hercules microcontroller. We use
 
 ![Launchpad](http://www.ti.com/diagrams/med_launchxl2-tms57012_jmi_0008_sm.jpg)
 
-> Send a message to Joe and Will on slack to see if he has any extra launchpads<br/>
-> EDIT: We just ordered 5 new ones :)
+> Send a message to Jarod on slack if you don't have a launchpad
 
 ## TI TMS570122x Information
 
@@ -53,6 +52,8 @@ After becoming comfortable with some of the peripherals on the TMS570, you're re
 
 - [What is freeRTOS?](http://socialledge.com/sjsu/index.php/FreeRTOS_Tutorial) - Intro to the functions and basics of freeRTOS. Read through the document and watch the Youtube videos linked inside.
 
-- [freeRTOS Project 0](http://hwtourist.blogspot.com/2013/08/hercules-launchpad-freertos-project-0.html) - Setting up freeRTOS in Halcogen. Creates two tasks and sends data between them with a queue. 
+- [Official freeRTOS page for TMS570](https://www.freertos.org/Free_RTOS_for_TI_RM48_and_TMS570.html) - Good reference if you need anything specifically related to the kernel.
 
-NOTE: If using a Launchpad or VCU REV0, make sure to select TMS570LS1224PGE_FREERTOS in Halcogen. If using a VCU REV1 or above, the MCU is a TMS570LS1227PGE which does NOT have a freeRTOS version in Halcogen. [This](http://www.ti.com/lit/an/spna237/spna237.pdf) document needs to be followed to create the right Halcogen setup.
+- [freeRTOS Project 0](http://hwtourist.blogspot.com/2013/08/hercules-launchpad-freertos-project-0.html) - Setting up freeRTOS in Halcogen with the TMS570. Creates two tasks and sends data between them with a queue. 
+
+NOTE: If using a Launchpad or VCU REV0, make sure to select TMS570LS1224PGE_FREERTOS in Halcogen. If using a VCU REV1 or above, the MCU is a TMS570LS1227PGE which does NOT have a freeRTOS version in Halcogen. [This document](http://www.ti.com/lit/an/spna237/spna237.pdf) needs to be followed to create the right Halcogen setup.
