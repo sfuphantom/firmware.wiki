@@ -57,4 +57,5 @@ After becoming comfortable with some of the peripherals on the TMS570, you're re
 - [freeRTOS Project 0](http://hwtourist.blogspot.com/2013/08/hercules-launchpad-freertos-project-0.html) - Setting up freeRTOS in Halcogen with the TMS570. Creates two tasks and sends data between them with a queue. 
 
 - [freeRTOS Notes from Soroush](https://drive.google.com/drive/folders/1bTWNZHDc-WTdab3haZyTCMZ8r35ohnEH?usp=sharing) - Read these reports, they explain a lot about freeRTOS!
+
 NOTE: If using a Launchpad or VCU REV0, make sure to select TMS570LS1224PGE_FREERTOS in Halcogen. If using a VCU REV1 or above, the MCU is a TMS570LS1227PGE which does NOT have a freeRTOS version in Halcogen. [This document](http://www.ti.com/lit/an/spna237/spna237.pdf) needs to be followed to create the right Halcogen setup.
