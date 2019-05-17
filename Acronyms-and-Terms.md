@@ -18,22 +18,22 @@ I2C - Inter-Integrated Circuit, this is a 2-wire serial communication protocol, 
 
 J-Link - This is a debugger from Segger, it allows us to debug code on our microcontroller.
 
-JTAG
+JTAG - Joint Test Action Group, this is the protocol used by debuggers to interact with the microcontroller.
 
-Logic Analyzer
+Logic Analyzer 
 
-LV
+LV - Low Voltage, per the SAE rules this is any voltage below 60V.
 
 MCU - Marvel Cinematic Universe (MicroController Unit)
 
 RAM
 
-SPI
+SPI - Serial Peripheral Interface, this is a 4-wire serial communication protocol, very commonly used due to its high speed.
 
-TMS570
+TMS570 - TI's Hercules line of microcontrollers, it is a ARM Cortex R4 and is automotive safety certified.
 
-UART
+UART - Universal Asynchronous Receiver Transmitter, this is a 2-wire serial communication protocol, our team uses it for BMS communication and displaying data on a laptop serial port.
 
-VCU
+VCU - Vehicle Control Unit, this is the main microcontroller in our vehicle.
 
-XDS110
+XDS110 - This is a debugger from TI, it is built in to the TMS570 launchpad.
