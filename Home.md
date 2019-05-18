@@ -59,3 +59,6 @@ After becoming comfortable with some of the peripherals on the TMS570, you're re
 - [freeRTOS Notes from Soroush](https://drive.google.com/drive/folders/1bTWNZHDc-WTdab3haZyTCMZ8r35ohnEH?usp=sharing) - Read these reports, they explain a lot about freeRTOS!
 
 NOTE: If using a Launchpad or VCU REV0, make sure to select TMS570LS1224PGE_FREERTOS in Halcogen. If using a VCU REV1 or above, the MCU is a TMS570LS1227PGE which does NOT have a freeRTOS version in Halcogen. [This document](http://www.ti.com/lit/an/spna237/spna237.pdf) needs to be followed to create the right Halcogen setup.
+
+![Logo_Underline_Purple](https://user-images.githubusercontent.com/18123877/57973206-0fc38480-795a-11e9-927f-67041a1900e5.png)
+
