@@ -27,6 +27,9 @@ Microcontroller info:
 Driver info:
 - [Driver](https://www.ftdichip.com/Drivers/D2XX.htm) - Required to work on  VCU 
 
+HET pins as GIO:
+- [Forum post](http://e2e.ti.com/support/microcontrollers/hercules/f/312/t/443311?How-to-us-HET-pins-as-GPIO-) - Although the TMS570 has two GPIO ports (A and B), only a few are exposed in our package (144LQFP). Turns out we can make use of the HET pins as general purpose I/O luckily.
+
 freeRTOS:
 - [freeRTOS Halcogen port to TMS570LS1227PGE](http://www.ti.com/lit/an/spna237/spna237.pdf) - Needed since Halcogen doesn't provide a specific configuration for our MCU variant. 
 ## Next Steps in Learning
