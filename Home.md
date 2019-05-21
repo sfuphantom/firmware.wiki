@@ -39,7 +39,7 @@ Once you have set up your launchpad and mastered Project 0, you're ready for the
 - If you would like another quick overview of [Creating a project and using Halcogen](
 https://www.youtube.com/watch?v=RB5lAcAtwx0&index=16&list=PLISmVLHAZbTTsPaPRmme9Rbqy5GNWHyR6)
 
-- [Using the SCI for UART Communication](https://www.youtube.com/watch?v=PpalANwuzIo&list=PLISmVLHAZbTTsPaPRmme9Rbqy5GNWHyR6&index=19)
+- [Using the SCI for UART Communication](https://www.youtube.com/watch?v=PpalANwuzIo&list=PLISmVLHAZbTTsPaPRmme9Rbqy5GNWHyR6&index=19) - Check out [this](https://github.com/sfuphantom/firmware/files/3203704/3716.SCI_RX_exercise.pdf) file to see the code more clearly
 
 - [Using the 12-bit ADC for analog inputs](https://www.youtube.com/watch?v=YOBWhFE0LZg&t=1s) - (hint: you may need to look in the schematics to find out what pin our ambient light sensor is)
 
