@@ -55,7 +55,7 @@ After becoming comfortable with some of the peripherals on the TMS570, you're re
 
 - [What is freeRTOS?](http://socialledge.com/sjsu/index.php/FreeRTOS_Tutorial) - Intro to the functions and basics of freeRTOS. Read through the document and watch the Youtube videos linked inside.
 
-- [Official freeRTOS page for TMS570](https://www.freertos.org/Free_RTOS_for_TI_RM48_and_TMS570.html) - Good reference if you need anything specifically related to the kernel.
+- [freeRTOS Intro & VCU Initial Code](https://docs.google.com/presentation/d/17uuB0VvrH2xczvabXV6e7dGGPUkRXGiUy5f6Qywzq4k/edit?usp=sharing) - Elvis' presentation on a high level intro to freeRTOS. Also explains the two main tasks in the initial VCU code.
 
 - [freeRTOS Project 0](http://hwtourist.blogspot.com/2013/08/hercules-launchpad-freertos-project-0.html) - Setting up freeRTOS in Halcogen with the TMS570. Creates two tasks and sends data between them with a queue. 
 
