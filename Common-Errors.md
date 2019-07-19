@@ -29,4 +29,12 @@ Solution: Replace "Digital" with "Digital_Lbk".
 
 ![2](https://user-images.githubusercontent.com/33042545/57496226-aa4f0400-7286-11e9-9df4-f8804069b0b8.png)
 
+### 4) Error: Program "make" is not found in PATH. 
 
+This is likely due to something wrong with your build configurations. This can often happen when importing projects across different versions of CCS.
+
+![image](https://user-images.githubusercontent.com/18123877/61509107-e5b23100-a9a1-11e9-876c-c0ffa14b9fec.png)
+
+Solution: Check the 'Use default build configuration' checkbox. Found by right-clicking project, selecting properties and navigating to C/C++ Build:
+
+![image](https://user-images.githubusercontent.com/18123877/61509009-71778d80-a9a1-11e9-9533-b6968ce348bf.png)
