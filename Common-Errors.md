@@ -54,3 +54,11 @@ Solution: Navigate to project properties and select the Run Time Support library
 Solution: in the ARM Linker File Search Path of Project Properties, include the file and directories as shown below.
 
 ![image](https://user-images.githubusercontent.com/18123877/61509962-c917f800-a9a5-11e9-92b4-db34eafc473b.png)
+
+### 7) Debugging not launching
+
+![image](https://user-images.githubusercontent.com/18123877/61510205-cff33a80-a9a6-11e9-9180-6a2e2528a704.png)
+
+Solution: Check the auto-run after launch checkbox 
+
+![image](https://user-images.githubusercontent.com/18123877/61510275-07fa7d80-a9a7-11e9-9e8d-61cd71c6f662.png)
