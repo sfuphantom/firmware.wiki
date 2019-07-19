@@ -38,3 +38,19 @@ This is likely due to something wrong with your build configurations. This can o
 Solution: Check the 'Use default build configuration' checkbox. Found by right-clicking project, selecting properties and navigating to C/C++ Build:
 
 ![image](https://user-images.githubusercontent.com/18123877/61509009-71778d80-a9a1-11e9-9533-b6968ce348bf.png)
+
+### 5) Run Time Support Library not found: 
+
+![image](https://user-images.githubusercontent.com/18123877/61509802-2f504b00-a9a5-11e9-97df-460eb980f587.png)
+
+Solution: Navigate to project properties and select the Run Time Support library to be automatic.
+
+![image](https://user-images.githubusercontent.com/18123877/61509838-53139100-a9a5-11e9-995f-8f8820190b9e.png)
+
+### 6) Cannot find file libc.a
+
+![image](https://user-images.githubusercontent.com/18123877/61509885-763e4080-a9a5-11e9-8d9c-e015b8b7b1da.png)
+
+Solution: in the ARM Linker File Search Path of Project Properties, include the file and directories as shown below.
+
+![image](https://user-images.githubusercontent.com/18123877/61509962-c917f800-a9a5-11e9-92b4-db34eafc473b.png)
