@@ -10,6 +10,8 @@ Here are some of the common terms and acronyms we use. Click the links to learn 
 
 - [DAC](https://en.wikipedia.org/wiki/Digital-to-analog_converter) - Digital to Analog Converter, this allows the microcontroller to send out analog voltages.
 
+- [HALCoGen](http://www.ti.com/tool/HALCOGEN) - Hardware Abstraction Layer Code Generator, this is a GUI-type interface that allows us to select all the drivers and pin initializations we want (i.e. GPIOs, ADC, SPI, CAN, etc..). It then auto-generates the low-level driver code for us to use in Code Composer.
+
 - HV - High Voltage, per the SAE rules this is any voltage greater than 60V.
 
 - [I2C](https://learn.sparkfun.com/tutorials/i2c/all) - Inter-Integrated Circuit, this is a 2-wire serial communication protocol, used often for small sensors and LCDs.
