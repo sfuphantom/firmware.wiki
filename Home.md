@@ -6,14 +6,18 @@ Team Phantom writes embedded C firmware on a TI Hercules microcontroller. We use
 
 > Send a message to Jarod on slack if you don't have a launchpad
 
+## Getting Started
+Start here to set up your dev environments, and compile code for the first time on the launchpad.
+- [Project 0!](http://processors.wiki.ti.com/index.php/LAUNCHXL2_TMS57012:_Project_0) This is how you first start up once 
+you have your launchpad, and write your first blinky code.
+  - It will go through how to download Code Composer Studio and Halcogen. Halcogen generates the lower level drivers for us to use on the microcontroller.
+  - Also, in general, when using Halcogen, use 2k resolution at 100% display in case buttons/check box are not in place
+
+- When you've finished Project 0, browse through the TMS570 information below. Then move on to the **Next Steps in Learning** section to continue with more tutorials.
+
 ## TI TMS570122x Information
 
 The following info can be found here: [TI TMS570LS12 WIKI](http://processors.wiki.ti.com/index.php/LAUNCHXL2-TMS57012)
-
-Getting started:
-- - Download Code Composer Studio [here](http://processors.wiki.ti.com/index.php/Download_CCS)
-  - Also, in general, when using Halcogen, use 2k resolution at 100% display in case buttons/check box are not in place
-- [Project 0!](http://processors.wiki.ti.com/index.php/LAUNCHXL2_TMS57012:_Project_0) This is how you first start up once you have your launchpad 
 
 Launchpad info:
 - [Jumper settings](http://processors.wiki.ti.com/index.php/LAUNCHXL2_TMS57012:_JumperSettings) - different jumpers will provide connections between different parts of the board
@@ -23,6 +27,13 @@ Launchpad info:
 Microcontroller info:
 - [Datasheet](http://www.ti.com/lit/pdf/spns190) - explains overview of the MCU, footprint, pin count, pin mux/IO
 - [Technical Reference Manual](http://www.ti.com/lit/ug/spnu515c/spnu515c.pdf) - huge document, use as a reference when needed, has every single thing about the microcontroller
+
+Code Composer Studio:
+- Download Code Composer Studio [here](http://processors.wiki.ti.com/index.php/Download_CCS).
+
+HALCoGen (Hardware Abstraction Layer Code Generator):
+- Download HALCoGen [here](http://www.ti.com/tool/HALCOGEN).
+
 
 J-link Support:
 - [Adding J-link to CCS as a debugger](https://www.segger.com/products/debug-probes/j-link/technology/ides/ti-code-composer/) - Needed to use the J-link to debug any of the VCUs in Code Composer Studio
