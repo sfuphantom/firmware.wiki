@@ -7,7 +7,7 @@ We currently use three different platforms to interact with our TMS570 microcont
 [Schematics](https://github.com/sfuphantom/hardware/blob/VCU/PHANTOM_VCU/PHANTOM_VCU.pdf) - These are the schematics for VCU REV0
 
 # VCU REV2
-[Schematics](https://github.com/sfuphantom/vcu-hw/blob/rev2/PHANTOM_VCU/PHANTOM_VCU.pdf) - These are the schematics for VCU REV1
+[Schematics](https://github.com/sfuphantom/vcu-hw/blob/rev2/PHANTOM_VCU/PHANTOM_VCU.pdf) - These are the schematics for VCU REV2
 
 ## Downloads for VCU REV2
 
