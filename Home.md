@@ -28,6 +28,9 @@ Microcontroller info:
 - [Datasheet](http://www.ti.com/lit/pdf/spns190) - explains overview of the MCU, footprint, pin count, pin mux/IO
 - [Technical Reference Manual](http://www.ti.com/lit/ug/spnu515c/spnu515c.pdf) - huge document, use as a reference when needed, has every single thing about the microcontroller
 
+HET pins as GIO:
+- [Forum post](http://e2e.ti.com/support/microcontrollers/hercules/f/312/t/443311?How-to-us-HET-pins-as-GPIO-) - Although the TMS570 has two GPIO ports (A and B), only a few are exposed in our package (144LQFP). Turns out we can make use of the HET pins as general purpose I/O luckily.
+
 Code Composer Studio:
 - Download Code Composer Studio [here](http://processors.wiki.ti.com/index.php/Download_CCS).
 
@@ -38,11 +41,8 @@ HALCoGen (Hardware Abstraction Layer Code Generator):
 J-link Support:
 - [Adding J-link to CCS as a debugger](https://www.segger.com/products/debug-probes/j-link/technology/ides/ti-code-composer/) - Needed to use the J-link to debug any of the VCUs in Code Composer Studio
 
-Driver info:
-- [Driver](https://www.ftdichip.com/Drivers/D2XX.htm) - Required to work on  VCU 
-
-HET pins as GIO:
-- [Forum post](http://e2e.ti.com/support/microcontrollers/hercules/f/312/t/443311?How-to-us-HET-pins-as-GPIO-) - Although the TMS570 has two GPIO ports (A and B), only a few are exposed in our package (144LQFP). Turns out we can make use of the HET pins as general purpose I/O luckily.
+FTDI Driver info:
+- [FTDI FT230 Driver](https://www.ftdichip.com/Drivers/D2XX.htm) - Required for the UART to USB converter on the VCU. (Allows communication between VCU and PC serial terminal)
 
 freeRTOS:
 - [freeRTOS Halcogen port to TMS570LS1227PGE](http://www.ti.com/lit/an/spna237/spna237.pdf) - Needed since Halcogen doesn't provide a specific configuration for our MCU variant. 
