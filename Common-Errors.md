@@ -89,6 +89,12 @@ HalcoGEN spelled 'Yield' wrong -_- ... Make sure you follow their spelling for t
 
 ![image](https://user-images.githubusercontent.com/18123877/66723818-801fe600-edd2-11e9-8152-108c86dc4aad.png)
 
+### 3) unresolved symbol xQueueCreateCountingSemaphoreStatic, first referenced in ./source/os_mpu_wrappers.obj	or unresolved symbol xQueueCreateMutexStatic, first referenced in ./source/os_mpu_wrappers.obj
+
+**Solution**: Static allocation of memory is something new in freeRTOS V9. It allows RAM to be statically allocated at compile time. For these static functions, you need to make sure the configSUPPORT_STATIC_ALLOCATION parameter is set to 1 in FreeRTOSConfig.h
+
+![image](https://user-images.githubusercontent.com/18123877/66724249-aa74a200-edd8-11e9-842f-49159380d8f3.png)
+
 
 
 
