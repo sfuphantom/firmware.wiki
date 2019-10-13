@@ -4,7 +4,7 @@ Here are some of the common errors we've run into, and the solutions we've found
 
 ![Error](https://user-images.githubusercontent.com/18123877/57494378-c4d0af80-727d-11e9-9508-9901881bb2f3.png)
 
-Solution: Try to see that all your include files are correct also ensure that you are using the proper connection type, as shown below 
+**Solution**: Try to see that all your include files are correct also ensure that you are using the proper connection type, as shown below 
 
 ![Includes](https://user-images.githubusercontent.com/18123877/57494397-e7fb5f00-727d-11e9-9523-f9fed4dfba4a.png)
 
@@ -14,7 +14,7 @@ Solution: Try to see that all your include files are correct also ensure that yo
 
 ![F021Error](https://user-images.githubusercontent.com/33042545/57495211-f8add400-7281-11e9-9467-d60882ab6c35.PNG)
 
-Solution: Check to ensure you have the include files as shown below. 
+**Solution**: Check to ensure you have the include files as shown below. 
 
 ![1](https://user-images.githubusercontent.com/33042545/57495213-fba8c480-7281-11e9-80e9-7e26b6b146e0.png)
 ![2](https://user-images.githubusercontent.com/33042545/57495215-fd728800-7281-11e9-8f10-23d66f3c2af2.png)
@@ -25,7 +25,7 @@ Solution: Check to ensure you have the include files as shown below.
  
 ![1](https://user-images.githubusercontent.com/33042545/57496225-aa4f0400-7286-11e9-9194-2f452d4f2ad5.png)
 
-Solution: Replace "Digital" with "Digital_Lbk". 
+**Solution**: Replace "Digital" with "Digital_Lbk". 
 
 ![2](https://user-images.githubusercontent.com/33042545/57496226-aa4f0400-7286-11e9-9df4-f8804069b0b8.png)
 
@@ -35,7 +35,7 @@ This is likely due to something wrong with your build configurations. This can o
 
 ![image](https://user-images.githubusercontent.com/18123877/61509107-e5b23100-a9a1-11e9-876c-c0ffa14b9fec.png)
 
-Solution: Check the 'Use default build configuration' checkbox. Found by right-clicking project, selecting properties and navigating to C/C++ Build:
+**Solution**: Check the 'Use default build configuration' checkbox. Found by right-clicking project, selecting properties and navigating to C/C++ Build:
 
 ![image](https://user-images.githubusercontent.com/18123877/61509009-71778d80-a9a1-11e9-9533-b6968ce348bf.png)
 
@@ -43,7 +43,7 @@ Solution: Check the 'Use default build configuration' checkbox. Found by right-c
 
 ![image](https://user-images.githubusercontent.com/18123877/61509802-2f504b00-a9a5-11e9-97df-460eb980f587.png)
 
-Solution: Navigate to project properties and select the Run Time Support library to be automatic.
+**Solution**: Navigate to project properties and select the Run Time Support library to be automatic.
 
 ![image](https://user-images.githubusercontent.com/18123877/61509838-53139100-a9a5-11e9-995f-8f8820190b9e.png)
 
@@ -51,7 +51,7 @@ Solution: Navigate to project properties and select the Run Time Support library
 
 ![image](https://user-images.githubusercontent.com/18123877/61509885-763e4080-a9a5-11e9-8d9c-e015b8b7b1da.png)
 
-Solution: in the ARM Linker File Search Path of Project Properties, include the file and directories as shown below.
+**Solution**: in the ARM Linker File Search Path of Project Properties, include the file and directories as shown below.
 
 ![image](https://user-images.githubusercontent.com/18123877/61509962-c917f800-a9a5-11e9-92b4-db34eafc473b.png)
 
@@ -59,6 +59,32 @@ Solution: in the ARM Linker File Search Path of Project Properties, include the 
 
 ![image](https://user-images.githubusercontent.com/18123877/61510205-cff33a80-a9a6-11e9-9180-6a2e2528a704.png)
 
-Solution: Check the auto-run after launch checkbox 
+**Solution**: Check the auto-run after launch checkbox 
 
 ![image](https://user-images.githubusercontent.com/18123877/61510275-07fa7d80-a9a7-11e9-9e8d-61cd71c6f662.png)
+
+# freeRTOS Errors
+
+### 1) unresolved symbol vApplicationMallocFailedHook, first referenced in ./source/os_heap.obj
+
+If you have this error, then you have likely selected the 'Use Malloc Failed Hook' checkbox in Halcogen. 
+
+![image](https://user-images.githubusercontent.com/18123877/66723214-51ead800-edcb-11e9-822d-18be7ca678a8.png)
+
+**Solution 1**: To solve the error, deselecting the checkbox should work. Alternatively, you can set the configUSE_MALLOC_FAILED_HOOK parameter to 0 in FreeRTOSConfig.h, which is essentially what HalcoGEN is changing with its checkbox.
+
+![image](https://user-images.githubusercontent.com/18123877/66723319-6e3b4480-edcc-11e9-89b7-b6c8d813a404.png) 
+
+If you actually need to use the Malloc Failed Hook, then you need to read a bit about it [here](https://drive.google.com/file/d/1Brwfy3_d-BbTyghljIZgeDwFgw1u1aIK/view?usp=sharing)on page 68. When freeRTOS attempts to allocate memory for something (tasks,queues,semaphores, etc...) it needs to use C's 'malloc' function which allocates memory on the **heap**. If that allocation fails for some reason, you can provide a function/callback/hook that does some error handling. This function is called vApplicationmallocFailedHook().
+
+![image](https://user-images.githubusercontent.com/18123877/66723232-8d85a200-edcb-11e9-8d73-c52138c78110.png)
+
+**Solution 2**: create the function in your application (sys_main.c) that does whatever you need in case of this memory allocation failure error.
+
+![image](https://user-images.githubusercontent.com/18123877/66723297-2f0cf380-edcc-11e9-8e92-3d1cc4506443.png)
+
+
+
+
+
+
