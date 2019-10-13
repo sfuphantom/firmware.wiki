@@ -46,6 +46,8 @@ FTDI Driver info:
 
 freeRTOS:
 - [freeRTOS Halcogen port to TMS570LS1227PGE](http://www.ti.com/lit/an/spna237/spna237.pdf) - Needed since Halcogen doesn't provide a specific configuration for our MCU variant. 
+- The last step of the tutorial is to change the linker file. This sets up the memory addresses of the MCU, and defines where freeRTOS will be stored. Because we are creating our own TMS5701227PGE_FREERTOS port, we need to specify these ourselves.
+- Right click the existing Halcogen-generated linker file (sys_link.cmd) and select 'Exclude from Build'. Instead of typing it out like the tutorial shows, [this linker file](https://drive.google.com/file/d/11EAmr2052TALEpvosiloZ6-3n_6EoCpF/view?usp=sharing) and paste it into your source folder. 
 ## Next Steps in Learning
 
 Once you have set up your launchpad and mastered Project 0, you're ready for the next steps! Below you will find a series of videos on different peripherals of our microcontroller. You'll learn how to communicate using different serial protocols, how to read sensors using analog to digital converters, output pulse-width modulated waves and a lot more..
