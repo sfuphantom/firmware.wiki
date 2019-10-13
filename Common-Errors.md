@@ -83,7 +83,11 @@ If you actually need to use the Malloc Failed Hook, then you need to read a bit 
 
 ![image](https://user-images.githubusercontent.com/18123877/66723297-2f0cf380-edcc-11e9-8e92-3d1cc4506443.png)
 
+### 2) unresolved symbol vPortYieldWithinAPI, first referenced in ./source/sys_vim.obj
 
+HalcoGEN spelled 'Yield' wrong -_- ... Make sure you follow their spelling for this function otherwise you'll get errors. 
+
+![image](https://user-images.githubusercontent.com/18123877/66723818-801fe600-edd2-11e9-8152-108c86dc4aad.png)
 
 
 
