@@ -95,6 +95,10 @@ HalcoGEN spelled 'Yield' wrong -_- ... Make sure you follow their spelling for t
 
 ![image](https://user-images.githubusercontent.com/18123877/66724249-aa74a200-edd8-11e9-842f-49159380d8f3.png)
 
+The user guide doesn't have any info on this since it doesn't cover freeRTOS V9 or V10. Luckily the [reference manual for V10.0](https://freertos.org/wp-content/uploads/2018/07/FreeRTOS_Reference_Manual_V10.0.0.pdf) is easily accessible. 
+
+![image](https://user-images.githubusercontent.com/18123877/66724293-16570a80-edd9-11e9-82ec-b41c4f03ceba.png)
+
 
 
 
