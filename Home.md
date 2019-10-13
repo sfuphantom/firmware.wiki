@@ -41,13 +41,13 @@ HALCoGen (Hardware Abstraction Layer Code Generator):
 J-link Support:
 - [Adding J-link to CCS as a debugger](https://www.segger.com/products/debug-probes/j-link/technology/ides/ti-code-composer/) - Needed to use the J-link to debug any of the VCUs in Code Composer Studio
 
-FTDI Driver info:
-- [FTDI FT230 Driver](https://www.ftdichip.com/Drivers/D2XX.htm) - Required for the UART to USB converter on the VCU. (Allows communication between VCU and PC serial terminal)
+SCI for VCU REV2:
+- [FTDI FT230 Driver](https://www.ftdichip.com/Drivers/D2XX.htm) - FTDI driver required for the UART/SCI to USB converter on the VCU. (Allows communication between VCU and PC serial terminal)
 
-freeRTOS:
+freeRTOS for VCU REV2:
 - [freeRTOS Halcogen port to TMS570LS1227PGE](http://www.ti.com/lit/an/spna237/spna237.pdf) - Needed since Halcogen doesn't provide a specific configuration for our MCU variant. 
-- The last step of the tutorial is to change the linker file. This sets up the memory addresses of the MCU, and defines where freeRTOS will be stored. Because we are creating our own TMS5701227PGE_FREERTOS port, we need to specify these ourselves.
-- Right click the existing Halcogen-generated linker file (sys_link.cmd) and select 'Exclude from Build'. Instead of typing it out like the tutorial shows, [this linker file](https://drive.google.com/file/d/11EAmr2052TALEpvosiloZ6-3n_6EoCpF/view?usp=sharing) and paste it into your source folder. 
+  * Follow the above link, the last step of the tutorial is to change the linker file. This sets up the memory addresses of the MCU, and defines where freeRTOS will be stored. Because we are creating our own TMS5701227PGE_FREERTOS port, we need to specify these ourselves.
+  * In Code Composer, select the existing Halcogen-generated linker file (sys_link.cmd) in the lefthand projects pane underneath your source folder. Right click it and select 'Exclude from Build'. Instead of typing it out like the tutorial shows, download [this linker file](https://drive.google.com/file/d/11EAmr2052TALEpvosiloZ6-3n_6EoCpF/view?usp=sharing) and paste it into your source folder. 
 ## Next Steps in Learning
 
 Once you have set up your launchpad and mastered Project 0, you're ready for the next steps! Below you will find a series of videos on different peripherals of our microcontroller. You'll learn how to communicate using different serial protocols, how to read sensors using analog to digital converters, output pulse-width modulated waves and a lot more..
