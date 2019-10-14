@@ -173,4 +173,14 @@ supply the RAM used by the Idle and Timer Service tasks if configSUPPORT_STATIC_
 
 is set to 1.
 ```
+### 5) unresolved symbol xTimerPendFunctionCall, first referenced in ./source/os_mpu_wrappers.obj	
 
+**Solution**: For the function to be valid, make sure configUSE_TIMERS in FreeRTOSConfig.h is set to 1. 
+
+![image](https://user-images.githubusercontent.com/18123877/66728747-b0c84580-edfb-11e9-8dc4-9b504e2fb655.png)
+
+![image](https://user-images.githubusercontent.com/18123877/66728768-cdfd1400-edfb-11e9-8faa-c9fca81dd016.png)
+
+Check to see if INCLUDE_xTimerPendFunctionCall exists in FreeRTOSConfig.h. If it doesn't, add it in a USER CODE section and define it to 1.
+
+![image](https://user-images.githubusercontent.com/18123877/66728717-837b9780-edfb-11e9-9b55-615f2e5ecd8b.png)
