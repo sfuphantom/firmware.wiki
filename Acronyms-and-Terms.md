@@ -32,6 +32,6 @@ Here are some of the common terms and acronyms we use. Click the links to learn 
 
 - [UART](https://learn.sparkfun.com/tutorials/serial-communication/uarts) - Universal Asynchronous Receiver Transmitter, this is a 2-wire serial communication protocol, our team uses it for BMS communication and displaying data on a laptop serial port.
 
-- [VCU](https://github.com/sfuphantom/vcu-hw) - Vehicle Control Unit, this is the main microcontroller in our vehicle.
+- [VCU](https://github.com/sfuphantom/firmware/wiki/VCU-&-TMS570s) - Vehicle Control Unit, this is the main microcontroller in our vehicle.
 
 - [XDS110](http://www.ti.com/tool/TMDSEMU110-U) - This is a debugger from TI, it is built in to the TMS570 launchpad.
