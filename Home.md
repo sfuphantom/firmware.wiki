@@ -21,7 +21,9 @@ The following info can be found here: [TI TMS570LS12 WIKI](http://processors.wik
 
 Launchpad info:
 - [Jumper settings](http://processors.wiki.ti.com/index.php/LAUNCHXL2_TMS57012:_JumperSettings) - different jumpers will provide connections between different parts of the board
+- [User Guide](http://www.ti.com/lit/ug/spnu613/spnu613.pdf) - good overview and intro to the launchpad, shows/describes the pinout of the pins on the board and other external peripherals (light sensor, regulators, connectors, etc..)
 - [Schematics](http://processors.wiki.ti.com/images/c/c1/LAUNCHXL2_TMS57012_RM46_REVA.pdf) - useful when you need to see which pins map to what outputs
+
 - [Board design and parts](http://processors.wiki.ti.com/images/f/f6/LAUNCHXL2_TMS57012_RM46_REVA_Eagle.zip) - if you are curious about the pcb design of the launchpad
 
 Microcontroller info:
