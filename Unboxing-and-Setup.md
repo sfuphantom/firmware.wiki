@@ -1,1 +1,30 @@
-# VCU Setup
+# VCU (& BMS Master) Setup
+
+Welcome to working with our Vehicle Control Unit! The VCU is the main control unit in the car. The same circuit board is used for the BMS Master, so if you are on the BMS team all the same VCU tutorials and setup apply to you as well. From here on out we'll refer to the circuit board as the VCU. 
+
+--> pic of everything in the box
+
+Open up your VCU box, it should contain the following: 
+* 1 VCU
+* 1 J-link Segger
+* 1 20-pin to 10-pin adapter (should already be plugged into the J-link)
+* 1 10-pin ribbon cable (should already be plugged into the adapter)
+* 1 USB type B to USB type A cable 
+* 1 USB type A to micro USB cable
+
+Plug the type-B cable into the J-link. If the 10-pin ribbon connector or adapter are not already attached, please connect them as shown below:
+
+--> pic of how to plug in the adapter and ribbon cable
+
+Carefully plug the ribbon connector into the VCU JTAG connector. Carefully plug the micro USB cable into the VCU connector. 
+
+--> pic of cables connected to VCU
+
+**Note**: NEVER use the VCU on an exposed metal table. The pins and pads on the bottom of the circuit board are very capable of shorting and placing the VCU on a metal table could short the circuit board and damage components. Place the VCU on an insulated surface (plastic, wood, cloth, ESD bag, etc..).
+
+**Note**: Please handle the board carefully, hold it only from the edges and avoid touching components if possible. ElectroStatic Discharge (ESD) is a board killer, good practice is to ground yourself as often as possible. 
+
+Okay on to the fun!
+
+Plug the J-link and the micro-USB cables into your computer. 
+
