@@ -24,7 +24,14 @@ Carefully plug the ribbon connector into the VCU JTAG connector. Carefully plug 
 
 **Note**: Please handle the board carefully, hold it only from the edges and avoid touching components if possible. ElectroStatic Discharge (ESD) is a board killer, good practice is to ground yourself as often as possible. 
 
-Okay on to the fun!
+Okay on to the fun stuff!
 
-Plug the J-link and the micro-USB cables into your computer. 
+Plug the J-link and the micro-USB cables into your computer. Two LEDs near the top of the board should turn on, they indicate 5V and 3.3V are both active. If these LEDs do not light up, double check your cable connection and USB port. If the port and cable work properly with other devices, please disconnect the VCU from the PC immediately and inform your Embedded Lead. 
+
+The J-link is a debugger and is used to flash code onto our microcontroller and debug it. Debugging means we can step line by line when we run the code, view the mcu registers and variable values live, and stop at breakpoints we set. 
+
+The USB cable provides 5V power to the VCU, and creates a serial connection. Verify that this connection is active by checking your Device Manager. A new device COM port should appear when the VCU is plugged in. This is what we'll use when we are sending data via the SCI to a serial port on the PC.
+
+
+
 
