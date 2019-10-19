@@ -26,6 +26,7 @@ Welcome to working with our Vehicle Control Unit! The VCU is the main control un
 **Note**: Please handle the board carefully, hold it only from the edges and avoid touching components if possible. ElectroStatic Discharge (ESD) is a board killer, good practice is to ground yourself as often as possible. 
 
 Okay on to the fun stuff!
+***
 
 ## Powering up
 
@@ -34,6 +35,7 @@ Okay on to the fun stuff!
 If these LEDs do not light up, double check your cable connection and USB port. If the port and cable work properly with other devices, please disconnect the VCU from the PC immediately and inform your Embedded Lead. 
 
 --> pic of VCU on with LEDs
+***
 
 ## J-Link Installation
 The J-link is a debugger and is used to flash code onto our microcontroller and debug it. Debugging means we can step line by line when we run the code, view the mcu registers and variable values live, and stop at breakpoints we set. 
@@ -49,10 +51,23 @@ To be able to use the J-Link debugger in Code Composer, you'll need to add the d
 2. Open up a pre-existing project. Make sure your target connection is set to the TMS570LS1227 as shown above.
 3. Debug the project. A pop-up window should appear mentioning the educational nature of the J-Link EDU. Click 'Do not show this message again today' and accept the terms. 
 4. Press play, and try out debugging features. Make sure the J-Link is able to stop, resume, and halt at breakpoints in the code.
+***
 
-## Serial COM Port (Windows)
+## Serial COM Port
 The micro USB cable connected to the VCU creates a serial connection with your computer. 
 
 1. Verify that this connection is active by checking your Device Manager. A new device COM port should appear when the VCU is plugged in. This is what we'll use when we are sending data via the SCI to a serial port on the PC.
-2. If the COM port does not appear, try unplugging and re-plugging in the VCU.
-3. If the COM port still does not appear, you may be missing the right driver. 
+
+--> pic
+
+If working with Mac or Linux, see the available serial ports by typing `ls /dev/tty.*` into the terminal. It should list everything connected. 
+
+--> pic
+
+2. If the COM port (or serial device) does not appear, try unplugging and re-plugging in the VCU. If the COM port still does not appear, you may be missing the right driver.
+3. Install the FTDI Virtual COM Port (VCP) drivers for your specific operating system (Windows, Linux, Mac). They enable the FTDI chip on the VCU to be recognized by your computer.
+
+--> pic of driver
+4.  Unplug and replug in the VCU. A new serial device should now show up. If nothing continues to happen, switch your micro USB cable, some of them are not capable of sending data. 
+
+Should the device continue to not connect successfully, please contact your Embedded Lead.
