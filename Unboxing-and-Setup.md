@@ -65,7 +65,7 @@ If working with Mac or Linux, see the available serial ports by typing `ls /dev/
 --> pic
 
 2. If the COM port (or serial device) does not appear, try unplugging and re-plugging in the VCU. If the COM port still does not appear, you may be missing the right driver.
-3. Install the FTDI Virtual COM Port (VCP) drivers for your specific operating system (Windows, Linux, Mac). They enable the FTDI chip on the VCU to be recognized by your computer.
+3. Install the FTDI [Virtual COM Port (VCP) drivers](https://www.ftdichip.com/Drivers/VCP.htm) for your specific operating system (Windows, Linux, Mac). They enable the FTDI chip on the VCU to be recognized by your computer.
 
 --> pic of driver
 4.  Unplug and replug in the VCU. A new serial device should now show up. If nothing continues to happen, switch your micro USB cable, some of them are not capable of sending data. 
