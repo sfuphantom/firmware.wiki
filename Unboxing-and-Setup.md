@@ -4,7 +4,8 @@ Welcome to working with our Vehicle Control Unit! The VCU is the main control un
 
 --> pic of everything in the box
 
-Open up your VCU box, it should contain the following: 
+1. Open up your VCU box, it should contain the following: 
+
 * 1 VCU
 * 1 J-link Segger
 * 1 20-pin to 10-pin adapter (should already be plugged into the J-link)
@@ -12,11 +13,11 @@ Open up your VCU box, it should contain the following:
 * 1 USB type B to USB type A cable 
 * 1 USB type A to micro USB cable
 
-Plug the type-B cable into the J-link. If the 10-pin ribbon connector or adapter are not already attached, please connect them as shown below:
+2. Plug the type-B cable into the J-link. If the 10-pin ribbon connector or adapter are not already attached, please connect them as shown below:
 
 --> pic of how to plug in the adapter and ribbon cable
 
-Carefully plug the ribbon connector into the VCU JTAG connector. Carefully plug the micro USB cable into the VCU connector. 
+3. Carefully plug the ribbon connector into the VCU JTAG connector. Carefully plug the micro USB cable into the VCU connector. 
 
 --> pic of cables connected to VCU
 
@@ -26,12 +27,21 @@ Carefully plug the ribbon connector into the VCU JTAG connector. Carefully plug 
 
 Okay on to the fun stuff!
 
+## Powering up
+
 Plug the J-link and the micro-USB cables into your computer. Two LEDs near the top of the board should turn on, they indicate 5V and 3.3V are both active. If these LEDs do not light up, double check your cable connection and USB port. If the port and cable work properly with other devices, please disconnect the VCU from the PC immediately and inform your Embedded Lead. 
 
 The J-link is a debugger and is used to flash code onto our microcontroller and debug it. Debugging means we can step line by line when we run the code, view the mcu registers and variable values live, and stop at breakpoints we set. 
 
 The USB cable provides 5V power to the VCU, and creates a serial connection. Verify that this connection is active by checking your Device Manager. A new device COM port should appear when the VCU is plugged in. This is what we'll use when we are sending data via the SCI to a serial port on the PC.
 
+## J-Link Installation
+To be able to use the J-Link debugger in Code Composer, you'll need to add the debugger to CCS. If you don't see the SEGGER J-Link Emulator in your project connection, install the driver below.
 
+1. [Adding J-Link to CCS as a debugger](https://www.segger.com/products/debug-probes/j-link/technology/ides/ti-code-composer/) - Needed to use the J-link to debug any of the VCUs in Code Composer Studio
 
+![image](https://user-images.githubusercontent.com/18123877/67059182-e8d9cc00-f10c-11e9-9cb0-cfd64e7e8629.png)
+
+2. Make sure your target connection is set to the TMS570LS1227 as shown above.
+3. 
 
