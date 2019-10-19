@@ -25,3 +25,45 @@ This tutorial assumes you have done project 0 before. If you have not, please go
 **NOTE**: When creating the Halcogen project, make sure to select the **TMS570LS1227PGE**. When creating the CCS project, make sure you select the SEGGER J-Link Emulator as the Connection, and the TMS570LS1227 as the Device.
 
 7. Try out different LED patterns, check out how the pin numbers correlate to the order of the LEDs on the physical circuit board.
+
+## RGB LEDs (HET as GPIOs)
+The VCU has an RGB status LED. It's useful to indicate the current state of the VCU. The RGB LED is connected to three different MCU pins, one for Red, one for Green, and one for Blue. 
+
+1. Examine page 4 of the schematic. Note that one side of each LED is connected to 3.3V. We control the bottom side voltage after the resistor. 
+
+2. Note that the LEDs are connected to the HET pins of the microcontroller, these require slightly different code than pins connected to GIO modules. Luckily the HET pins can act as digital inputs and outputs as well. 
+
+![image](https://user-images.githubusercontent.com/18123877/67150390-d4f8ac00-f26b-11e9-823c-808725e30e11.png)
+***
+
+**Red LED    - HET1[28]**
+
+**Green LED  - HET1[8]**
+
+**Blue LED   - HET1[26]**
+
+**NOTE**: The logic for the signals is inverted. When 3.3V is sent from the MCU pins, the LED has no potential difference across it and current will not flow to turn it on. When 0V is sent from the MCU pins, the LED current will flow and turn on. 
+
+4. To use the HET pins as GPIOs, you only need to enable the GIO driver. Enable it in Halcogen.
+
+![image](https://user-images.githubusercontent.com/18123877/67150470-af1fd700-f26c-11e9-8979-2a1bb582b843.png)
+***
+5. While gioInit() is used to initialize all the GIO pins normally, the HET pins need to be initialized by using the GIO APIs. 
+
+6. Set all the HET pins to GPIO outputs by using `gioSetDirection(hetPORT1, 0xFFFFFFFF);`Note the **hetPORT1** instead of gioPORTA for example. 
+
+7. If you'd like you can set more parameters for the HET pins: pull-up/pull-down, open drain, push-pull etc.. For this tutorial we only need to set the direction to output as done in the last step.
+
+8. Turn OFF the three LEDs by using the GIO API function gioSetBit(). 
+
+![image](https://user-images.githubusercontent.com/18123877/67151034-b64ae300-f274-11e9-9be5-e1adf1acb241.png)
+***
+
+9. Toggle the green LED by using `gioToggleBit(hetPORT1, 8);`
+
+Use your favourite method for blinking an LED. One option is to use timers, another is to put the LED blinking in freeRTOS tasks. Here we'll just put a basic busy wait delay. 
+
+![image](https://user-images.githubusercontent.com/18123877/67151045-e2fefa80-f274-11e9-9ae5-4771117791cd.png)
+***
+
+10. Blink the red and blue LEDs. Create cool patterns!
