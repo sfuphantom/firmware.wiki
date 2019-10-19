@@ -29,19 +29,30 @@ Okay on to the fun stuff!
 
 ## Powering up
 
-Plug the J-link and the micro-USB cables into your computer. Two LEDs near the top of the board should turn on, they indicate 5V and 3.3V are both active. If these LEDs do not light up, double check your cable connection and USB port. If the port and cable work properly with other devices, please disconnect the VCU from the PC immediately and inform your Embedded Lead. 
+1. Plug the J-link and the micro-USB cables into your computer. The USB cable provides 5V power to the VCU. Two LEDs near the top of the board should turn on, they indicate 5V and 3.3V are both active. 
 
-The J-link is a debugger and is used to flash code onto our microcontroller and debug it. Debugging means we can step line by line when we run the code, view the mcu registers and variable values live, and stop at breakpoints we set. 
+If these LEDs do not light up, double check your cable connection and USB port. If the port and cable work properly with other devices, please disconnect the VCU from the PC immediately and inform your Embedded Lead. 
 
-The USB cable provides 5V power to the VCU, and creates a serial connection. Verify that this connection is active by checking your Device Manager. A new device COM port should appear when the VCU is plugged in. This is what we'll use when we are sending data via the SCI to a serial port on the PC.
+--> pic of VCU on with LEDs
 
 ## J-Link Installation
+The J-link is a debugger and is used to flash code onto our microcontroller and debug it. Debugging means we can step line by line when we run the code, view the mcu registers and variable values live, and stop at breakpoints we set. 
+
 To be able to use the J-Link debugger in Code Composer, you'll need to add the debugger to CCS. If you don't see the SEGGER J-Link Emulator in your project connection, install the driver below.
 
 1. [Adding J-Link to CCS as a debugger](https://www.segger.com/products/debug-probes/j-link/technology/ides/ti-code-composer/) - Needed to use the J-link to debug any of the VCUs in Code Composer Studio
 
 ![image](https://user-images.githubusercontent.com/18123877/67059182-e8d9cc00-f10c-11e9-9cb0-cfd64e7e8629.png)
 
-2. Make sure your target connection is set to the TMS570LS1227 as shown above.
-3. 
+***
 
+2. Open up a pre-existing project. Make sure your target connection is set to the TMS570LS1227 as shown above.
+3. Debug the project. A pop-up window should appear mentioning the educational nature of the J-Link EDU. Click 'Do not show this message again today' and accept the terms. 
+4. Press play, and try out debugging features. Make sure the J-Link is able to stop, resume, and halt at breakpoints in the code.
+
+## Serial COM Port (Windows)
+The micro USB cable connected to the VCU creates a serial connection with your computer. 
+
+1. Verify that this connection is active by checking your Device Manager. A new device COM port should appear when the VCU is plugged in. This is what we'll use when we are sending data via the SCI to a serial port on the PC.
+2. If the COM port does not appear, try unplugging and re-plugging in the VCU.
+3. If the COM port still does not appear, you may be missing the right driver. 
