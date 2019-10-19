@@ -3,8 +3,7 @@
 LEDs are the best! They are the fundamental component to any good debugging or disco party. Let's blink some LEDs on the VCU.
 
 ## Classic GIO
-This tutorial assumes you have done project 0 before. If you have not, please go to the Home page on the right ------------------------> 
-and review it. 
+This tutorial assumes you have done project 0 before. If you have not, please go to the Home page on the right and review it. 
 
 1. Figure out which pins of the VCU have LEDs attached. For this we will need the [schematic](https://github.com/sfuphantom/vcu-hw/blob/rev2/PHANTOM_VCU/PHANTOM_VCU.pdf). 
 
@@ -22,5 +21,7 @@ and review it.
 ***
 
 6. Using this information, blink the LEDs the same way you would in Project 0. (Halcogen initialization & CCS code)
+
+**NOTE**: When creating the Halcogen project, make sure to select the **TMS570LS1227PGE**. When creating the CCS project, make sure you select the SEGGER J-Link Emulator as the Connection, and the TMS570LS1227 as the Device.
 
 7. Try out different LED patterns, check out how the pin numbers correlate to the order of the LEDs on the physical circuit board.
