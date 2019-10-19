@@ -60,7 +60,25 @@ The micro USB cable connected to the VCU creates a serial connection with your c
 
 --> pic
 
-If working with Mac or Linux, see the available serial ports by typing `ls /dev/tty.*` into the terminal. It should list everything connected. 
+If working with Mac or Linux, list all the connected USB devices by typing `ioreg -p IOUSB` into the terminal. It should list everything connected. The terminal should look as shown below.  
+
+![image](https://user-images.githubusercontent.com/33042545/67151079-6ae50480-f275-11e9-9a14-49185949ff19.png)
+
+From the image above, the arrow shows a USB connection below the J-Link connection. To confirm if this is the COM port of the VCU, go to: 
+
+About This Mac -> System Report -> USB (under Hardware)-> Look for 'USB2.0 Hub' in the USB device tree 
+
+Next, 
+
+Select 'FT230X Basic UART' and look for the 'Serial Number', keep this window open - shown below:
+
+![image](https://user-images.githubusercontent.com/33042545/67151204-2ce8e000-f277-11e9-9071-6083cb40c97d.png)
+
+
+Next, open CCS Terminal and look for the 'Serial Port' that has the name as the 'Serial Number' from the previous step - shown below:
+
+![image](https://user-images.githubusercontent.com/33042545/67151183-bf3cb400-f276-11e9-8a40-94182864715b.png)
+
 
 --> pic
 
