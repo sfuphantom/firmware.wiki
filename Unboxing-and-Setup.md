@@ -77,7 +77,7 @@ Select 'FT230X Basic UART' and look for the 'Serial Number', keep this window op
 
 Next, open CCS Terminal and look for the 'Serial Port' that has the name as the 'Serial Number' from the previous step - shown below:
 
-![image](https://user-images.githubusercontent.com/33042545/67151183-bf3cb400-f276-11e9-8a40-94182864715b.png)
+![image](https://user-images.githubusercontent.com/33042545/67151209-5c97e800-f277-11e9-9d4d-cdd4d62a5f91.png)
 
 
 --> pic
