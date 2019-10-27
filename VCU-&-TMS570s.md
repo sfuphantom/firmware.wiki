@@ -3,13 +3,11 @@ We currently use three different platforms to interact with our TMS570 microcont
 
 ![MCUs](https://user-images.githubusercontent.com/18123877/65451877-e2e61900-ddf4-11e9-905d-e3365ea90bce.PNG)
 
-# VCU REV0
-[Schematics](https://github.com/sfuphantom/hardware/blob/VCU/PHANTOM_VCU/PHANTOM_VCU.pdf) - These are the schematics for VCU REV0
-
 # VCU REV2
 [Schematics](https://github.com/sfuphantom/vcu-hw/blob/rev2/PHANTOM_VCU/PHANTOM_VCU.pdf) - These are the schematics for VCU REV2
 
 ## Downloads for VCU REV2
+Follow the tutorials on the other VCU pages, they show you the procedures on how to install the downloads
 
 J-link Support:
 - [Adding J-link to CCS as a debugger](https://www.segger.com/products/debug-probes/j-link/technology/ides/ti-code-composer/) - Needed to use the J-link to debug any of the VCUs in Code Composer Studio
