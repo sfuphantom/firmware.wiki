@@ -2,4 +2,4 @@
 The purple boxes indicate microcontrollers, other white boxes are sensors or other peripherals in the vehicle.
 
 
-![system_architecture](https://user-images.githubusercontent.com/18123877/65178409-80180a80-da0d-11e9-887b-56ea9815da66.png)
+![System Architecture](https://user-images.githubusercontent.com/18123877/68080354-f488ec00-fdb6-11e9-8d3b-60cbc95fc98b.png)
