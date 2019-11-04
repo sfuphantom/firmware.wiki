@@ -3,7 +3,7 @@
   * [Common Errors](https://github.com/sfuphantom/firmware/wiki/Common-Errors)
   * [Installing Halcogen on Mac/Linux](https://github.com/sfuphantom/firmware/wiki/Installing-Halcogen-on-a-Mac-Linux)
   * [System Architecture](https://github.com/sfuphantom/firmware/wiki/System-Architecture)
-  * [VCU Intro](https://github.com/sfuphantom/firmware/wiki/VCU-&-TMS570s)
+  * [VCU Intro (Schematics found here)](https://github.com/sfuphantom/firmware/wiki/VCU-&-TMS570s)
     * [Unboxing and Setup](https://github.com/sfuphantom/firmware/wiki/Unboxing-and-Setup)
     * [Blinky Tutorial](https://github.com/sfuphantom/firmware/wiki/Blinky)
     * [SCI/UART Tutorial](https://github.com/sfuphantom/firmware/wiki/SCI-(UART))
