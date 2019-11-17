@@ -11,7 +11,7 @@ Start here to set up your dev environments, and compile code for the first time 
 - [Project 0!](http://processors.wiki.ti.com/index.php/LAUNCHXL2_TMS57012:_Project_0) This is how you first start up once 
 you have your launchpad, and write your first blinky code.
 - If the above Project 0 link does not take you to a wiki, view the real [archived version here](https://web.archive.org/web/20180831194240/http://processors.wiki.ti.com/index.php/LAUNCHXL2_TMS57012:_Project_0).
-  - It will go through how to download Code Composer Studio and Halcogen. Halcogen generates the lower level drivers for us to use on the microcontroller.
+  - It will go through how to download Code Composer Studio and Halcogen. Halcogen generates the lower level drivers for us to use on the microcontroller. Make sure you download Code Composer Studio version 9.
   - Also, in general, when using Halcogen, use 2k resolution at 100% display in case buttons/check box are not in place
 
 - When you've finished Project 0, browse through the TMS570 information below. Then move on to the **Next Steps in Learning** section to continue with more tutorials.
