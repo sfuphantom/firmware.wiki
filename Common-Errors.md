@@ -89,7 +89,15 @@ HalcoGEN spelled 'Yield' wrong -_- ... Make sure you follow their spelling for t
 
 ![image](https://user-images.githubusercontent.com/18123877/66723818-801fe600-edd2-11e9-8152-108c86dc4aad.png)
 
-### 3) unresolved symbol xQueueCreateCountingSemaphoreStatic, first referenced in ./source/os_mpu_wrappers.obj	or unresolved symbol xQueueCreateMutexStatic, first referenced in ./source/os_mpu_wrappers.obj
+### 3) unresolved symbol vPreemptiveTick, first referenced in ./source/sys_vim.obj
+
+![image](https://user-images.githubusercontent.com/18123877/69485205-117e7100-0df1-11ea-8163-2ea64b203ad1.png)
+
+You need to make sure the ISR in the VIM is listed as **vPortPreemptiveTick **for this to work properly.. 
+
+![image](https://user-images.githubusercontent.com/18123877/66723818-801fe600-edd2-11e9-8152-108c86dc4aad.png)
+
+### 4) unresolved symbol xQueueCreateCountingSemaphoreStatic, first referenced in ./source/os_mpu_wrappers.obj	or unresolved symbol xQueueCreateMutexStatic, first referenced in ./source/os_mpu_wrappers.obj
 
 **Solution**: Static allocation of memory is something new in freeRTOS V9. It allows RAM to be statically allocated at compile time. For these static functions, you need to make sure the configSUPPORT_STATIC_ALLOCATION parameter is set to 1 in FreeRTOSConfig.h
 
@@ -99,7 +107,7 @@ The user guide doesn't have any info on this since it doesn't cover freeRTOS V9 
 
 ![image](https://user-images.githubusercontent.com/18123877/66724293-16570a80-edd9-11e9-82ec-b41c4f03ceba.png)
 
-### 4) unresolved symbol vApplicationGetIdleTaskMemory, first referenced in ./source/os_tasks.obj or unresolved symbol vApplicationGetTimerTaskMemory, first referenced in ./source/os_timer.obj
+### 5) unresolved symbol vApplicationGetIdleTaskMemory, first referenced in ./source/os_tasks.obj or unresolved symbol vApplicationGetTimerTaskMemory, first referenced in ./source/os_timer.obj
 
 **Solution**: Follow the steps from the freeRTOS.org [page on FreeRTOSConfig.h](https://www.freertos.org/a00110.html) it is super useful! 
 
@@ -173,7 +181,7 @@ supply the RAM used by the Idle and Timer Service tasks if configSUPPORT_STATIC_
 
 is set to 1.
 ```
-### 5) unresolved symbol xTimerPendFunctionCall, first referenced in ./source/os_mpu_wrappers.obj	
+### 6) unresolved symbol xTimerPendFunctionCall, first referenced in ./source/os_mpu_wrappers.obj	
 
 **Solution**: For the function to be valid, make sure configUSE_TIMERS in FreeRTOSConfig.h is set to 1. 
 
