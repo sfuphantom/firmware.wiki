@@ -2,6 +2,7 @@
   * [Acronyms and Terms](https://github.com/sfuphantom/firmware/wiki/Acronyms-and-Terms)
   * [Common Errors](https://github.com/sfuphantom/firmware/wiki/Common-Errors)
   * [Installing Halcogen on Mac/Linux](https://github.com/sfuphantom/firmware/wiki/Installing-Halcogen-on-a-Mac-Linux)
+  * [CAN Intro - In Progress](https://github.com/sfuphantom/firmware/wiki/CAN)
   * [System Architecture](https://github.com/sfuphantom/firmware/wiki/System-Architecture)
   * [VCU Intro (Schematics found here)](https://github.com/sfuphantom/firmware/wiki/VCU-&-TMS570s)
     * [Unboxing and Setup](https://github.com/sfuphantom/firmware/wiki/Unboxing-and-Setup)
