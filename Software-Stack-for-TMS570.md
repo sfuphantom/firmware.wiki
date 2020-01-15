@@ -1,7 +1,8 @@
-## This is a diagram of the software stack for the TMS570. The TMS570 is used in our vehicle for both the VCU and BMS. 
+## This is a diagram of the software stack for the TMS570
 
 ![image](https://user-images.githubusercontent.com/18123877/72478983-0c61f080-37a8-11ea-93a3-f4f59d064347.png)
 
+## The TMS570 is used in our vehicle for both the VCU and BMS
 The lowest layer is the platform layer. This contains the TMS570LS1227 IC held on the VCU (and BMS Master) PCBs. 
 
 The layer above is the Halcogen drivers layer. Halcogen automatically generates APIs for using the low level peripheral drivers of the MCU, based on an easy-to-use GUI.
