@@ -4,6 +4,7 @@
   * [Installing Halcogen on Mac/Linux](https://github.com/sfuphantom/firmware/wiki/Installing-Halcogen-on-a-Mac-Linux)
   * [CAN Intro - In Progress](https://github.com/sfuphantom/firmware/wiki/CAN-Tutorial)
   * [System Architecture](https://github.com/sfuphantom/firmware/wiki/System-Architecture)
+  * [Software Stack (VCU)](https://github.com/sfuphantom/firmware/wiki-Software-Stack)
   * [VCU Intro (Schematics found here)](https://github.com/sfuphantom/firmware/wiki/VCU-&-TMS570s)
     * [Unboxing and Setup](https://github.com/sfuphantom/firmware/wiki/Unboxing-and-Setup)
     * [Blinky Tutorial](https://github.com/sfuphantom/firmware/wiki/Blinky)
