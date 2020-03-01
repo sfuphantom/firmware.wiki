@@ -63,6 +63,14 @@ This is likely due to something wrong with your build configurations. This can o
 
 ![image](https://user-images.githubusercontent.com/18123877/61510275-07fa7d80-a9a7-11e9-9e8d-61cd71c6f662.png)
 
+### 8) adcIsConversionComplete infinite loop
+
+If your code is stuck in this infinite loop, you are just waiting for the ADC in the microcontroller to finish conversion and set a flag in the registers. If the flag is never set then there is likely a hardware issue inside the IC and the loop will never exit. 
+
+Online forums say this is simply a hardware issue and the microcontroller should be replaced.
+
+![image](https://user-images.githubusercontent.com/18123877/75621501-0488c080-5b4a-11ea-83ee-448e9034cf15.png)
+
 # freeRTOS Errors
 
 ### 1) unresolved symbol vApplicationMallocFailedHook, first referenced in ./source/os_heap.obj
