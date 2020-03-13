@@ -50,20 +50,22 @@ The VCU has an RGB status LED. It's useful to indicate the current state of the 
 ***
 5. While gioInit() is used to initialize all the GIO pins normally, the HET pins need to be initialized by using the GIO APIs. 
 
-6. Set all the HET pins to GPIO outputs by using `gioSetDirection(hetPORT1, 0xFFFFFFFF);`Note the **hetPORT1** instead of gioPORTA for example. 
+6. Make sure to #include "gio.h" and "het.h"
 
-7. If you'd like you can set more parameters for the HET pins: pull-up/pull-down, open drain, push-pull etc.. For this tutorial we only need to set the direction to output as done in the last step.
+7. Set all the HET pins to GPIO outputs by using `gioSetDirection(hetPORT1, 0xFFFFFFFF);`Note the **hetPORT1** instead of gioPORTA for example. 
 
-8. Turn OFF the three LEDs by using the GIO API function gioSetBit(). 
+8. If you'd like you can set more parameters for the HET pins: pull-up/pull-down, open drain, push-pull etc.. For this tutorial we only need to set the direction to output as done in the last step.
+
+9. Turn OFF the three LEDs by using the GIO API function gioSetBit(). 
 
 ![image](https://user-images.githubusercontent.com/18123877/67151034-b64ae300-f274-11e9-9be5-e1adf1acb241.png)
 ***
 
-9. Toggle the green LED by using `gioToggleBit(hetPORT1, 8);`
+10. Toggle the green LED by using `gioToggleBit(hetPORT1, 8);`
 
 Use your favourite method for blinking an LED. One option is to use timers, another is to put the LED blinking in freeRTOS tasks. Here we'll just put a basic busy wait delay. 
 
 ![image](https://user-images.githubusercontent.com/18123877/67151045-e2fefa80-f274-11e9-9ae5-4771117791cd.png)
 ***
 
-10. Blink the red and blue LEDs. Create cool patterns!
+11. Blink the red and blue LEDs. Create cool patterns!
