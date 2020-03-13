@@ -42,7 +42,7 @@ The VCU has an RGB status LED. It's useful to indicate the current state of the 
 
 **Blue LED   - HET1[26]**
 
-**NOTE**: The logic for the signals is inverted. When 3.3V is sent from the MCU pins, the LED has no potential difference across it and current will not flow to turn it on. When 0V is sent from the MCU pins, the LED current will flow and turn on. 
+**NOTE**: The logic for the signals is inverted **for these 3 HET signals (HET1_28, HET1_8, HET1_26) on the LEDs** (all other HET pins operate normally). When 3.3V is sent from the MCU pins, the LED has no potential difference across it and current will not flow to turn it on. When 0V is sent from the MCU pins, the LED current will flow and turn on. 
 
 4. To use the HET pins as GPIOs, you only need to enable the GIO driver. Enable it in Halcogen.
 
