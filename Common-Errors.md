@@ -205,7 +205,7 @@ Check to see if INCLUDE_xTimerPendFunctionCall exists in FreeRTOSConfig.h. If it
 
 ![image](https://user-images.githubusercontent.com/18123877/73396614-9f198980-4296-11ea-9c80-184112368b78.png)
 
-**Solution**: For some reason when using the TMS570LS1227 with the freeRTOS port things get funky.. all these problems don't seem to show up when just using the easy TMS570LS1224PGE_FREERTOS Halcogen file. In the file os_mpu_wrappers.c, MPU_xTimerCreateStatic exists but MPU_xTimerCreateStatic does NOT. (But it does in the TMS5701224 project..)
+**Solution**: For some reason when using the TMS570LS1227 with the freeRTOS port things get funky.. all these problems don't seem to show up when just using the easy TMS570LS1224PGE_FREERTOS Halcogen file. In the file os_mpu_wrappers.c, MPU_xTimerCreateStatic exists but MPU_xTimerCreate does NOT. (But it does in the TMS5701224 project..)
 
 **configUSE_TIMERS must be set to 1 and configSUPPORT_DYNAMIC_ALLOCATION must be set to 1 in freeRTOSConfig.h for these timer functions to be available.**
 
