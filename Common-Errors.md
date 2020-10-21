@@ -71,6 +71,17 @@ Online forums say this is simply a hardware issue and the microcontroller should
 
 ![image](https://user-images.githubusercontent.com/18123877/75621501-0488c080-5b4a-11ea-83ee-448e9034cf15.png)
 
+### 9) Error: too few arguments in function call (for ltoa function)
+
+This usually means you have missed an argument in the function call. If it is for ltoa and you only have 2 arguments but it wants 3, this could be that you are using too new of a compiler. 
+
+![image](https://user-images.githubusercontent.com/18123877/96660939-ccfc9d80-12ff-11eb-8fca-ac604568f913.png)
+
+**Solution**: Switch to a v18 compiler version. 
+
+![image](https://user-images.githubusercontent.com/18123877/96661098-26fd6300-1300-11eb-8f60-8b253ee4ef73.png)
+
+
 # freeRTOS Errors
 
 ### 1) unresolved symbol vApplicationMallocFailedHook, first referenced in ./source/os_heap.obj
