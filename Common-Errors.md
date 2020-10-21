@@ -81,6 +81,16 @@ This usually means you have missed an argument in the function call. If it is fo
 
 ![image](https://user-images.githubusercontent.com/18123877/96661098-26fd6300-1300-11eb-8f60-8b253ee4ef73.png)
 
+### 10) ERROR: mklib: gmake error during rtsv744_A_be_v3D16_eabi.lib build
+
+This means that the expected runtime support library was not found. 
+
+![image](https://user-images.githubusercontent.com/18123877/96661226-6d52c200-1300-11eb-9fe1-2d8b6aa4e26a.png)
+
+
+**Solution**: Download the file and include it in the proper folder. 
+ 
+![image](https://user-images.githubusercontent.com/18123877/96661269-86f40980-1300-11eb-882f-96b8847eba64.png)
 
 # freeRTOS Errors
 
