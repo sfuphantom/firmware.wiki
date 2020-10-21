@@ -88,7 +88,7 @@ This means that the expected runtime support library was not found.
 ![image](https://user-images.githubusercontent.com/18123877/96661226-6d52c200-1300-11eb-9fe1-2d8b6aa4e26a.png)
 
 
-**Solution**: Download the file and include it in the proper folder. It should now be found even if set as <automatic> in the runtime support library section of the Project Properties. If still not found then navigate and select if specifically.
+**Solution**: Download the file and include it in the proper folder. It should now be found even if set as automatic in the runtime support library section of the Project Properties. If still not found then navigate and select if specifically.
  
 ![image](https://user-images.githubusercontent.com/18123877/96661269-86f40980-1300-11eb-882f-96b8847eba64.png)
 
