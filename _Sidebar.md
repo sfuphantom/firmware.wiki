@@ -10,3 +10,4 @@
     * [Blinky Tutorial](https://github.com/sfuphantom/firmware/wiki/Blinky)
     * [SCI/UART Tutorial](https://github.com/sfuphantom/firmware/wiki/SCI-(UART))
     * [freeRTOS Setup](https://github.com/sfuphantom/firmware/wiki/freeRTOS-Setup)
+  * [Embedded Programming Fundamentals](https://github.com/sfuphantom/firmware/wiki/Embedded-Programming-Fundamentals)
