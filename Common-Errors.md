@@ -14,12 +14,18 @@ Here are some of the common errors we've run into, and the solutions we've found
 
 ![F021Error](https://user-images.githubusercontent.com/33042545/57495211-f8add400-7281-11e9-9467-d60882ab6c35.PNG)
 
-**Solution**: Check to ensure you have the include files as shown below. 
+**Solution**: Check to ensure you have the include files as shown below and ARM Linker search path. 
 
-![1](https://user-images.githubusercontent.com/33042545/57495213-fba8c480-7281-11e9-80e9-7e26b6b146e0.png)
-![2](https://user-images.githubusercontent.com/33042545/57495215-fd728800-7281-11e9-8f10-23d66f3c2af2.png)
-![3](https://user-images.githubusercontent.com/33042545/57495216-fea3b500-7281-11e9-9a7e-75983353af0f.png)
-![4](https://user-images.githubusercontent.com/33042545/57495219-006d7880-7282-11e9-9754-36e810904346.png)
+Arm Linker > File Search Path,
+<br /> On MAC: <br />
+![1](https://user-images.githubusercontent.com/32022111/138615534-80ba7061-4467-4a1d-b2a0-d4ad924e7d17.png)
+<br /> On Windows: <br />
+![2](https://user-images.githubusercontent.com/32022111/138615581-ade2d149-ed8c-4f5c-829d-4250514a48f7.png)
+<br /> Arm Compiler > Include Options,
+<br /> On MAC: <br />
+![3](https://user-images.githubusercontent.com/32022111/138615690-ffcd7726-6032-4ee4-a798-e49f6656d243.png)
+<br /> On Windows: <br />
+![4](https://user-images.githubusercontent.com/32022111/138615696-b101dcdf-ac62-4441-8689-9600ae56549b.png)
 
 ### 3) The following ''LoopBackType_t" error occurred when implementing mibSPI:
  
