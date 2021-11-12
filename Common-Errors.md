@@ -14,18 +14,10 @@ Here are some of the common errors we've run into, and the solutions we've found
 
 ![F021Error](https://user-images.githubusercontent.com/33042545/57495211-f8add400-7281-11e9-9467-d60882ab6c35.PNG)
 
-**Solution**: Check to ensure you have the include files as shown below and ARM Linker search path. 
+**Solution**: Change the Herculus Folder Variable to the OS you are using. 
 
-Arm Linker > File Search Path,
-<br /> On MAC: <br />
-![1](https://user-images.githubusercontent.com/32022111/138615534-80ba7061-4467-4a1d-b2a0-d4ad924e7d17.png)
-<br /> On Windows: <br />
-![2](https://user-images.githubusercontent.com/32022111/138615581-ade2d149-ed8c-4f5c-829d-4250514a48f7.png)
-<br /> Arm Compiler > Include Options,
-<br /> On MAC: <br />
-![3](https://user-images.githubusercontent.com/32022111/138615690-ffcd7726-6032-4ee4-a798-e49f6656d243.png)
-<br /> On Windows: <br />
-![4](https://user-images.githubusercontent.com/32022111/138615696-b101dcdf-ac62-4441-8689-9600ae56549b.png)
+![Hercules Variables](https://user-images.githubusercontent.com/32022111/141537870-f93290b6-af31-452f-98c5-12b36749c9e0.PNG)
+![Hercules Variables MAC](https://user-images.githubusercontent.com/32022111/141537999-9e1cdbde-90e1-4146-830d-9f823f9ddd72.PNG)
 
 ### 3) The following ''LoopBackType_t" error occurred when implementing mibSPI:
  
